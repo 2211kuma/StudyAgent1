@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>执行轨迹 · StudyAgent</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <div class="brand">StudyAgent<small>工具调用轨迹</small></div>
+    <a class="chip ghost" href="{{ url_for('index') }}">返回对话</a>
+  </div>
+</header>
+<main class="wrap">
+  <table class="table">
+    <thead><tr><th>#</th><th>会话</th><th>轮次</th><th>工具</th><th>参数</th><th>结果</th><th>耗时</th><th>时间</th></tr></thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td>{{ r.log_id }}</td>
+        <td>{{ r.session_id }}</td>
+        <td>{{ r.turn }}</td>
+        <td>{{ r.tool }}</td>
+        <td><code>{{ r.args_json }}</code></td>
+        <td class="{{ 'bad' if not r.ok }}"><code>{{ r.result_json }}</code></td>
+        <td>{{ r.elapsed_ms }}ms</td>
+        <td>{{ r.created_at }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="8">暂无记录</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</main>
+</body>
+</html>
