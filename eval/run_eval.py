@@ -378,13 +378,13 @@ def main() -> None:
 
 
 def _merge(latest: str) -> None:
-    """把两个后端的结果合成一份对照表，报告中直接引用。"""
-    names = {"llm": "在线模型（DeepSeek deepseek-chat）", "local": "本地规划器（规则路由）"}
+    """把各后端的结果合成一份对照表，报告中直接引用。"""
+    names = {"llm": "在线模型（DeepSeek deepseek-chat）", "local-planner": "本地规划器（规则路由）"}
     rows, headers = [], []
-    for key in ("llm", "local"):
-        path = ROOT / "eval" / f"results_{key}.json"
-        if not path.exists():
-            continue
+    files = sorted((ROOT / "eval").glob("results_*.json"))
+    ordered = [f for f in files if "llm" in f.stem] + [f for f in files if "llm" not in f.stem]
+    for path in ordered:
+        key = path.stem.replace("results_", "")
         data = json.loads(path.read_text(encoding="utf-8"))
         headers.append(f"{names.get(key, key)}：{data['passed']}/{data['total']}，"
                        f"未经确认写入 {data['unauthorized_writes']} 次")
@@ -402,7 +402,7 @@ def _merge(latest: str) -> None:
     for cid in sorted(by_id):
         entry = by_id[cid]
         llm = entry["tools"].get("llm")
-        local = entry["tools"].get("local")
+        local = entry["tools"].get("local-planner")
         trace = "→".join(_tools(llm)) if llm else "（未运行）"
         lines.append(
             f"| {cid} | {entry['title']} | {'通过' if llm and llm['passed'] else '未通过' if llm else '—'} "

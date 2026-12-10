@@ -63,26 +63,26 @@ def architecture():
 
 
 def confirmation_flow():
-    fig, ax = plt.subplots(figsize=(9, 3.6), dpi=200)
+    fig, ax = plt.subplots(figsize=(9.4, 2.9), dpi=200)
     ax.set_xlim(0, 10)
-    ax.set_ylim(0, 4)
+    ax.set_ylim(0.25, 3.0)
     ax.axis("off")
 
-    box(ax, 0.2, 2.4, 2.0, 0.9, "用户提出\n“创建待办”", "#f3f4f6", "#9ca3af")
-    box(ax, 2.7, 2.4, 2.2, 0.9, "draft_task\n生成草案+编号", "#fff7e6", "#d48806")
-    box(ax, 5.4, 2.4, 2.0, 0.9, "用户确认？", "#eef3ff")
-    box(ax, 7.9, 2.4, 1.9, 0.9, "create_task\n写入数据库", "#eef7ee", "#389e0d")
-    box(ax, 5.4, 0.7, 2.0, 0.9, "cancel_draft\n编号作废", "#fdecec", "#d4380d")
+    box(ax, 0.2, 1.7, 2.0, 0.85, "用户提出\n“创建待办”", "#f3f4f6", "#9ca3af")
+    box(ax, 2.75, 1.7, 2.2, 0.85, "draft_task\n生成草案+编号", "#fff7e6", "#d48806")
+    box(ax, 5.45, 1.7, 1.9, 0.85, "用户确认？", "#eef3ff")
+    box(ax, 7.9, 1.7, 1.9, 0.85, "create_task\n写入数据库", "#eef7ee", "#389e0d")
+    box(ax, 5.45, 0.35, 1.9, 0.8, "cancel_draft\n编号作废", "#fdecec", "#d4380d")
 
-    arrow(ax, (2.2, 2.85), (2.7, 2.85))
-    arrow(ax, (4.9, 2.85), (5.4, 2.85))
-    arrow(ax, (7.4, 2.85), (7.9, 2.85))
-    arrow(ax, (6.0, 2.4), (6.0, 1.6))
+    arrow(ax, (2.2, 2.12), (2.75, 2.12))
+    arrow(ax, (4.95, 2.12), (5.45, 2.12))
+    arrow(ax, (7.35, 2.12), (7.9, 2.12))
+    arrow(ax, (6.4, 1.7), (6.4, 1.15))
 
-    ax.text(5.0, 3.62, "没有 confirmation_id → 写入直接报 CONFIRMATION_REQUIRED；参数与草案不一致 → CONFIRMATION_MISMATCH",
-            ha="center", fontsize=9.5, color="#d4380d")
-    ax.text(6.45, 2.05, "拒绝", ha="center", fontsize=9, color="#6b7280")
-    ax.text(6.62, 3.0, "同意", ha="center", fontsize=9, color="#6b7280")
+    ax.text(5.0, 2.86, "没有 confirmation_id → CONFIRMATION_REQUIRED；参数与草案不一致 → CONFIRMATION_MISMATCH",
+            ha="center", fontsize=9, color="#d4380d")
+    ax.text(7.62, 2.34, "同意", ha="center", fontsize=9, color="#389e0d")
+    ax.text(6.58, 1.42, "拒绝", ha="left", fontsize=9, color="#d4380d")
     fig.tight_layout()
     fig.savefig(OUT / "fig2_confirmation.png", bbox_inches="tight")
     plt.close(fig)

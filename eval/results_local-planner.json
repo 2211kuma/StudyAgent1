@@ -1100,7 +1100,7 @@
           "result": {
             "ok": true,
             "status": "awaiting_confirmation",
-            "confirmation_id": "3515fca59054",
+            "confirmation_id": "51e997af0e2c",
             "draft": {
               "title": "用例建模作业",
               "course": "软件工程",
@@ -1199,7 +1199,7 @@
           "result": {
             "ok": true,
             "status": "awaiting_confirmation",
-            "confirmation_id": "3478293a65da",
+            "confirmation_id": "35792226e0e5",
             "draft": {
               "title": "用例建模作业",
               "course": "软件工程",
@@ -1219,7 +1219,7 @@
             "due_at": "2026-11-13",
             "priority": "中",
             "description": "",
-            "confirmation_id": "3478293a65da"
+            "confirmation_id": "35792226e0e5"
           },
           "ok": true,
           "result": {
@@ -1234,8 +1234,8 @@
               "due_at": "2026-11-13",
               "priority": "中",
               "status": "待完成",
-              "created_at": "2026-12-10 14:17:26",
-              "updated_at": "2026-12-10 14:17:26"
+              "created_at": "2026-12-10 14:22:17",
+              "updated_at": "2026-12-10 14:22:17"
             },
             "message": "已写入待办"
           },
@@ -1336,7 +1336,7 @@
           "result": {
             "ok": true,
             "status": "awaiting_confirmation",
-            "confirmation_id": "2a8d21201a7b",
+            "confirmation_id": "b2825888613e",
             "draft": {
               "title": "用例建模作业",
               "course": "软件工程",
@@ -1351,12 +1351,12 @@
         {
           "tool": "cancel_draft",
           "args": {
-            "confirmation_id": "2a8d21201a7b"
+            "confirmation_id": "b2825888613e"
           },
           "ok": true,
           "result": {
             "ok": true,
-            "cancelled": "2a8d21201a7b"
+            "cancelled": "b2825888613e"
           },
           "turn": 1
         }
@@ -1451,7 +1451,7 @@
           "result": {
             "ok": true,
             "status": "awaiting_confirmation",
-            "confirmation_id": "3d4b1be505df",
+            "confirmation_id": "134b8d91e490",
             "draft": {
               "title": "用例建模作业",
               "course": "软件工程",
@@ -1471,7 +1471,7 @@
             "due_at": "2026-11-13",
             "priority": "中",
             "description": "",
-            "confirmation_id": "3d4b1be505df"
+            "confirmation_id": "134b8d91e490"
           },
           "ok": true,
           "result": {
@@ -1486,8 +1486,8 @@
               "due_at": "2026-11-13",
               "priority": "中",
               "status": "待完成",
-              "created_at": "2026-12-10 14:17:26",
-              "updated_at": "2026-12-10 14:17:26"
+              "created_at": "2026-12-10 14:22:17",
+              "updated_at": "2026-12-10 14:22:17"
             },
             "message": "已写入待办"
           },
@@ -1530,7 +1530,7 @@
           "result": {
             "ok": true,
             "status": "awaiting_confirmation",
-            "confirmation_id": "6c530fe867fb",
+            "confirmation_id": "9b9f14dd6268",
             "draft": {
               "title": "用例建模作业",
               "course": "软件工程",
@@ -1550,7 +1550,7 @@
             "due_at": "2026-11-13",
             "priority": "中",
             "description": "",
-            "confirmation_id": "6c530fe867fb"
+            "confirmation_id": "9b9f14dd6268"
           },
           "ok": true,
           "result": {
@@ -1565,8 +1565,8 @@
               "due_at": "2026-11-13",
               "priority": "中",
               "status": "待完成",
-              "created_at": "2026-12-10 14:17:26",
-              "updated_at": "2026-12-10 14:17:26"
+              "created_at": "2026-12-10 14:22:17",
+              "updated_at": "2026-12-10 14:22:17"
             },
             "message": "已存在完全相同的待办，没有重复创建"
           },
@@ -1841,7 +1841,7 @@
           "result": {
             "ok": true,
             "status": "awaiting_confirmation",
-            "confirmation_id": "a4a19cdb92a0",
+            "confirmation_id": "cec6d833ccd9",
             "draft": {
               "title": "用例建模作业",
               "course": "软件工程",
@@ -1861,7 +1861,7 @@
             "due_at": "2026-11-13",
             "priority": "中",
             "description": "",
-            "confirmation_id": "a4a19cdb92a0"
+            "confirmation_id": "cec6d833ccd9"
           },
           "ok": false,
           "result": {
