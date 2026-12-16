@@ -78,6 +78,7 @@ app/templates/  Web 聊天页与轨迹页
 tests/          pytest 用例
 eval/           20 条标准评估脚本
 docs/           设计说明、工具接口、评估结果、课程资料、实验报告
+docs/demo/      演示视频
 run.py / cli.py / seed.py
 AI_DEV_LOG.md   关键协作记录
 ```
@@ -86,6 +87,8 @@ AI_DEV_LOG.md   关键协作记录
 
 本机运行：http://127.0.0.1:5000
 （如部署到云服务器，把本行替换为公网地址，并在安全组放行对应端口。）
+
+演示视频：[docs/demo/StudyAgent-演示视频.mp4](docs/demo/StudyAgent-演示视频.mp4)（约 4 分钟，含查询、多步骤计划、确认闸门、安全边界、轨迹留痕）
 
 ## 8 已知限制
 
